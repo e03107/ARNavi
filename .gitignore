@@ -1,0 +1,58 @@
+# Unity specific
+ARnavi/Library/
+ARnavi/Temp/
+ARnavi/Obj/
+ARnavi/Build/
+ARnavi/Builds/
+ARnavi/Logs/
+ARnavi/UserSettings/
+
+# Recursive backup
+**/Library/
+**/Temp/
+**/Obj/
+**/Build/
+**/Builds/
+**/Logs/
+**/UserSettings/
+
+# Auto-generated
+**/AssetStoreTools*
+**/Plugins/Editor/JetBrains*
+**/.vs/
+**/.gradle/
+**/ExportedObj/
+**/.consulo/
+**/*.csproj
+**/*.unityproj
+**/*.sln
+**/*.suo
+**/*.tmp
+**/*.user
+**/*.userprefs
+**/*.pidb
+**/*.booproj
+**/*.svd
+**/*.pdb
+**/*.opendb
+**/*.VC.db
+**/*.pidb.meta
+**/*.pdb.meta
+**/*.mdb.meta
+**/sysinfo.txt
+**/*.apk
+**/*.aab
+**/*.unitypackage
+
+# Large Binaries
+*.aar
+*.dylib
+*.so
+# *.dll # dll might be needed for plugins, but check size if large
+
+# Private Logs settings
+unity_test.log
+test_results.xml
+**/TestResults*.xml
+*.log
+*.tar.gz
